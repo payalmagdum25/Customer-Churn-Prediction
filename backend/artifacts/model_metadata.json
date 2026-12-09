@@ -1,0 +1,26 @@
+{
+    "model_version": "logistic-regression-20261208-195929",
+    "model_type": "Logistic Regression",
+    "training_date": "2026-12-08T19:59:29.196994+00:00",
+    "training_records": 400,
+    "validation_records": 100,
+    "features_used": [
+        "tenure_months",
+        "monthly_charges",
+        "total_charges",
+        "num_support_calls",
+        "late_payments",
+        "contract",
+        "internet_service",
+        "payment_method"
+    ],
+    "validation_metrics": {
+        "precision_at_20": 0.55,
+        "recall_at_20": 0.4583333333333333,
+        "average_precision": 0.5755527051756039,
+        "roc_auc": 0.8031798245614035,
+        "precision": 0.4186046511627907,
+        "recall": 0.75,
+        "f1_score": 0.5373134328358209
+    }
+}
