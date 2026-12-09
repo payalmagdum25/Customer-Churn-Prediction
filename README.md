@@ -1,7 +1,7 @@
 
-### 1. **Install dependencies:** `python -m venv venv; .\venv\Scripts\python.exe -m pip install -r requirements.txt; npm --prefix frontend install`
-### 2. **Start backend:** `Set-Location backend; ..\venv\Scripts\python.exe -m uvicorn app.main:app --reload` — API documentation: http://127.0.0.1:8000/docs
-### 3. **Start frontend:** `npm --prefix frontend run dev` — Application: http://localhost:5173
+#### 1. **Install dependencies:** `python -m venv venv; .\venv\Scripts\python.exe -m pip install -r requirements.txt; npm --prefix frontend install`
+#### 2. **Start backend:** `Set-Location backend; ..\venv\Scripts\python.exe -m uvicorn app.main:app --reload` — API documentation: http://127.0.0.1:8000/docs
+#### 3. **Start frontend:** `npm --prefix frontend run dev` — Application: http://localhost:5173
 
 # Customer Churn Prediction Service
 
